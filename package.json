@@ -1,0 +1,15 @@
+{
+  "name": "wire-face-lab",
+  "version": "1.0.0",
+  "description": "Turn wire segments into faces",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "license": "MIT",
+  "dependencies": {
+    "@turf/boolean-point-in-polygon": "7.5.1",
+    "@turf/envelope": "7.5.1",
+    "@turf/helpers": "7.5.1",
+    "@turf/invariant": "7.5.1",
+    "@turf/meta": "7.5.1"
+  }
+}
